@@ -1,0 +1,12 @@
+# Datos personales, respaldos y archivos locales
+*.xlsx
+*.xls
+*.csv
+*.sqlite
+*.db
+*.bak
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
